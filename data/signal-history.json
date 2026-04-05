@@ -1,0 +1,3589 @@
+[
+  {
+    "id": "signal-ETH-1775239657627",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 32 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 32,
+    "detectedAt": 1775239657627,
+    "analyzedAt": 1775239657627,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5,
+    "priceAfter24h": 3245.5,
+    "returnPct24h": 0,
+    "checkedAt": 1775396911533
+  },
+  {
+    "id": "signal-LINK-1775239657627",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 10,
+    "detectedAt": 1775239657627,
+    "analyzedAt": 1775239657627,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5,
+    "priceAfter24h": 3245.5,
+    "returnPct24h": 0,
+    "checkedAt": 1775396911533
+  },
+  {
+    "id": "signal-ETH-1775239673438",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 32 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 32,
+    "detectedAt": 1775239673437,
+    "analyzedAt": 1775239673438,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5,
+    "priceAfter24h": 3245.5,
+    "returnPct24h": 0,
+    "checkedAt": 1775396911533
+  },
+  {
+    "id": "signal-LINK-1775239673438",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 10,
+    "detectedAt": 1775239673437,
+    "analyzedAt": 1775239673438,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5,
+    "priceAfter24h": 3245.5,
+    "returnPct24h": 0,
+    "checkedAt": 1775396911533
+  },
+  {
+    "id": "signal-ETH-1775396911525",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775396911522,
+    "analyzedAt": 1775396911525,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775396911525",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775396911522,
+    "analyzedAt": 1775396911525,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775396925599",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775396925598,
+    "analyzedAt": 1775396925599,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775396925599",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775396925598,
+    "analyzedAt": 1775396925599,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775396946507",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775396946506,
+    "analyzedAt": 1775396946507,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775396946507",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775396946506,
+    "analyzedAt": 1775396946507,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775397235513",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775397235512,
+    "analyzedAt": 1775397235513,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775397235513",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775397235512,
+    "analyzedAt": 1775397235513,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775399898301",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775399898300,
+    "analyzedAt": 1775399898301,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775399898301",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775399898300,
+    "analyzedAt": 1775399898301,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775399958304",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775399958304,
+    "analyzedAt": 1775399958304,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775399958304",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775399958304,
+    "analyzedAt": 1775399958304,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400018310",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400018310,
+    "analyzedAt": 1775400018310,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400018310",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400018310,
+    "analyzedAt": 1775400018310,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400078309",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400078309,
+    "analyzedAt": 1775400078309,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400078309",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400078309,
+    "analyzedAt": 1775400078309,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400138312",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400138311,
+    "analyzedAt": 1775400138312,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400138312",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400138311,
+    "analyzedAt": 1775400138312,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400198318",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400198317,
+    "analyzedAt": 1775400198318,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400198318",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400198317,
+    "analyzedAt": 1775400198318,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400258322",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400258322,
+    "analyzedAt": 1775400258322,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400258322",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400258322,
+    "analyzedAt": 1775400258322,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400318338",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400318337,
+    "analyzedAt": 1775400318338,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400318339",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400318337,
+    "analyzedAt": 1775400318338,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400378318",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400378317,
+    "analyzedAt": 1775400378318,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400378318",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400378317,
+    "analyzedAt": 1775400378318,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400438322",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400438321,
+    "analyzedAt": 1775400438322,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400438322",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400438321,
+    "analyzedAt": 1775400438322,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400498313",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400498313,
+    "analyzedAt": 1775400498313,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400498313",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400498313,
+    "analyzedAt": 1775400498313,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400558324",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400558323,
+    "analyzedAt": 1775400558324,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400558324",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400558323,
+    "analyzedAt": 1775400558324,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400618322",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400618322,
+    "analyzedAt": 1775400618322,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400618322",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400618322,
+    "analyzedAt": 1775400618322,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400678318",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400678317,
+    "analyzedAt": 1775400678318,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400678318",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400678317,
+    "analyzedAt": 1775400678318,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400738323",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400738322,
+    "analyzedAt": 1775400738323,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400738323",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400738322,
+    "analyzedAt": 1775400738323,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400798311",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400798311,
+    "analyzedAt": 1775400798311,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400798312",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400798311,
+    "analyzedAt": 1775400798311,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400858311",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400858309,
+    "analyzedAt": 1775400858310,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400858311",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400858309,
+    "analyzedAt": 1775400858310,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400918305",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400918305,
+    "analyzedAt": 1775400918305,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400918305",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400918305,
+    "analyzedAt": 1775400918305,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775400978309",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775400978308,
+    "analyzedAt": 1775400978309,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775400978309",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775400978308,
+    "analyzedAt": 1775400978309,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401038305",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401038305,
+    "analyzedAt": 1775401038305,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401038305",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401038305,
+    "analyzedAt": 1775401038305,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401098305",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401098305,
+    "analyzedAt": 1775401098305,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401098305",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401098305,
+    "analyzedAt": 1775401098305,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401158321",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401158321,
+    "analyzedAt": 1775401158321,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401158321",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401158321,
+    "analyzedAt": 1775401158321,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401218319",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401218318,
+    "analyzedAt": 1775401218319,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401218319",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401218318,
+    "analyzedAt": 1775401218319,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401278324",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401278323,
+    "analyzedAt": 1775401278324,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401278324",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401278323,
+    "analyzedAt": 1775401278324,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401338332",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401338332,
+    "analyzedAt": 1775401338332,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401338332",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401338332,
+    "analyzedAt": 1775401338332,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401398319",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401398318,
+    "analyzedAt": 1775401398319,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401398319",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401398318,
+    "analyzedAt": 1775401398319,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401458319",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401458319,
+    "analyzedAt": 1775401458319,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401458319",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401458319,
+    "analyzedAt": 1775401458319,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401518323",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401518322,
+    "analyzedAt": 1775401518323,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401518323",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401518322,
+    "analyzedAt": 1775401518323,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401578323",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401578322,
+    "analyzedAt": 1775401578323,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401578323",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401578322,
+    "analyzedAt": 1775401578323,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401638325",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401638324,
+    "analyzedAt": 1775401638325,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401638325",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401638324,
+    "analyzedAt": 1775401638325,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401698321",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401698320,
+    "analyzedAt": 1775401698321,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401698321",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401698320,
+    "analyzedAt": 1775401698321,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401758323",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401758322,
+    "analyzedAt": 1775401758323,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401758323",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401758322,
+    "analyzedAt": 1775401758323,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401818330",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401818329,
+    "analyzedAt": 1775401818330,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401818330",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401818329,
+    "analyzedAt": 1775401818330,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401878330",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401878329,
+    "analyzedAt": 1775401878330,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401878330",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401878329,
+    "analyzedAt": 1775401878330,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401938330",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401938329,
+    "analyzedAt": 1775401938330,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401938330",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401938329,
+    "analyzedAt": 1775401938330,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775401998330",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775401998330,
+    "analyzedAt": 1775401998330,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775401998331",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775401998330,
+    "analyzedAt": 1775401998330,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402058381",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402058379,
+    "analyzedAt": 1775402058381,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402058382",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402058379,
+    "analyzedAt": 1775402058381,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402118372",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402118371,
+    "analyzedAt": 1775402118372,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402118372",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402118371,
+    "analyzedAt": 1775402118372,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402178343",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402178342,
+    "analyzedAt": 1775402178343,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402178343",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402178342,
+    "analyzedAt": 1775402178343,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402238339",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402238338,
+    "analyzedAt": 1775402238339,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402238339",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402238338,
+    "analyzedAt": 1775402238339,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402298340",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402298339,
+    "analyzedAt": 1775402298340,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402298340",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402298339,
+    "analyzedAt": 1775402298340,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402358334",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402358333,
+    "analyzedAt": 1775402358334,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402358334",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402358333,
+    "analyzedAt": 1775402358334,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402418341",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402418340,
+    "analyzedAt": 1775402418341,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402418341",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402418340,
+    "analyzedAt": 1775402418341,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402478422",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402478419,
+    "analyzedAt": 1775402478422,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402478422",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402478419,
+    "analyzedAt": 1775402478422,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402538339",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402538339,
+    "analyzedAt": 1775402538339,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402538339",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402538339,
+    "analyzedAt": 1775402538339,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402598360",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402598360,
+    "analyzedAt": 1775402598360,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402598360",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402598360,
+    "analyzedAt": 1775402598360,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402658271",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402658270,
+    "analyzedAt": 1775402658271,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402658271",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402658270,
+    "analyzedAt": 1775402658271,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402718274",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402718273,
+    "analyzedAt": 1775402718274,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402718274",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402718273,
+    "analyzedAt": 1775402718274,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-ETH-1775402778324",
+    "symbol": "ETH",
+    "chains": [
+      "ethereum",
+      "base",
+      "arbitrum",
+      "optimism"
+    ],
+    "convergenceScore": 90,
+    "aiConviction": 95,
+    "compositeScore": 92,
+    "classification": "STRONG_BUY",
+    "thesis": "Smart money is accumulating ETH across 4 chains with $5.2M net inflow. This cross-chain convergence pattern resembles the pre-rally accumulation phase seen before the Q3 2025 breakout. 36 independent fund wallets are building positions simultaneously, suggesting institutional-grade conviction. The multi-chain presence indicates hedge funds using L2s for cost-efficient accumulation before a major move.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before ETH rallied 18% in Q3 2025",
+    "netflowUsd": 5220000,
+    "buyVolumeUsd": 2520000,
+    "smartMoneyBuyers": 36,
+    "detectedAt": 1775402778323,
+    "analyzedAt": 1775402778324,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  },
+  {
+    "id": "signal-LINK-1775402778324",
+    "symbol": "LINK",
+    "chains": [
+      "ethereum",
+      "arbitrum",
+      "polygon"
+    ],
+    "convergenceScore": 76,
+    "aiConviction": 86,
+    "compositeScore": 80,
+    "classification": "STRONG_BUY",
+    "thesis": "Chainlink accumulation detected on 3 chains. Smart money funds are positioning ahead of expected CCIP v2 announcement. The cross-chain buying pattern suggests whales expect a protocol-level catalyst within 1-2 weeks.",
+    "risks": [
+      "Market-wide downturn could override signal",
+      "Smart money could be hedging, not accumulating"
+    ],
+    "catalysts": [
+      "Upcoming protocol upgrade",
+      "Institutional fund rebalancing cycle",
+      "Cross-chain bridge activity increase"
+    ],
+    "timeHorizon": "72h",
+    "historicalPattern": "Similar pattern seen before LINK rallied 18% in Q3 2025",
+    "netflowUsd": 930000,
+    "buyVolumeUsd": 280000,
+    "smartMoneyBuyers": 11,
+    "detectedAt": 1775402778323,
+    "analyzedAt": 1775402778324,
+    "outcome": "PENDING",
+    "priceAtDetection": 3245.5
+  }
+]
