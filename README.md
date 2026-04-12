@@ -1,6 +1,6 @@
 # Nansen Alpha Executor v2
 
-Autonomous smart money intelligence pipeline: **52 real CLI calls** across **28+ unique endpoints**, multi-chain discovery, coordination detection (BFS wallet graph), 8-factor risk scoring gate, perp/derivatives intelligence, Nansen AI Agent analysis, and risk-gated trade execution.
+Autonomous smart money intelligence pipeline with **live 3D dashboard**: **52 real CLI calls** across **28+ unique endpoints**, multi-chain discovery, coordination detection (BFS wallet graph), 8-factor risk scoring gate with radar visualization, perp/derivatives intelligence, Nansen AI Agent analysis, and risk-gated trade execution.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue)
 ![Nansen CLI](https://img.shields.io/badge/Nansen%20CLI-v1.27.0-black)
@@ -9,6 +9,21 @@ Autonomous smart money intelligence pipeline: **52 real CLI calls** across **28+
 ![Chains](https://img.shields.io/badge/Chains-Solana%20%2B%20Base-purple)
 ![Trading](https://img.shields.io/badge/nansen--trading-Risk%20Gated-green)
 ![Risk Gate](https://img.shields.io/badge/Risk%20Gate-8%20Factor-yellow)
+![Dashboard](https://img.shields.io/badge/Dashboard-3D%20Interactive-blueviolet)
+
+## Live Dashboard
+
+Interactive web dashboard with real pipeline data visualization:
+
+- **3D Whale Network Graph**: Force-directed 3D visualization of whale wallet clusters, coordination hubs, and token relationships using WebGL
+- **8-Factor Risk Radar Charts**: SVG radar charts showing Market Cap, Liquidity, Buy/Sell Ratio, SM Flow, Whale Backing, Coordination, Momentum, and Distribution scores per token
+- **Token Signal Cards**: Risk-graded cards (A/B/C/D/F) with real-time metrics, conviction scores, and trade recommendations
+- **Pipeline Status View**: 7-phase execution timeline with endpoint distribution and latency metrics
+- **Coordination Detection**: Cluster analysis cards with visual wallet relationship graphs
+
+```bash
+cd web && npm install && npm run dev
+```
 
 ## What Makes This Different
 
