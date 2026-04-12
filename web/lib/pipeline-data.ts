@@ -218,17 +218,18 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
       id: `token-${token.symbol}`,
       label: token.symbol,
       group: `chain-${token.chain}`,
-      size: Math.max(8, token.alphaScore / 4),
+      size: 4,
       isController: false,
     });
   }
 
   for (const whale of whales) {
+    const shortAddr = whale.address.slice(0, 6) + '...' + whale.address.slice(-4);
     nodes.push({
       id: `whale-${whale.address}`,
-      label: whale.address,
+      label: shortAddr,
       group: `chain-${whale.chain}`,
-      size: 5 + whale.relatedWallets + whale.counterparties,
+      size: 2.5 + Math.min(whale.counterparties, 3) * 0.5,
       isController: whale.counterparties > 2,
     });
   }
@@ -237,9 +238,9 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
     const hubId = `cluster-${cluster.hub}`;
     nodes.push({
       id: hubId,
-      label: `Hub: ${cluster.hub.slice(0, 8)}`,
+      label: `Hub ${cluster.hub.slice(0, 6)}`,
       group: `chain-${cluster.chain}`,
-      size: cluster.clusterScore * 2,
+      size: 3 + Math.min(cluster.clusterScore, 5) * 0.3,
       isController: true,
     });
 
@@ -247,9 +248,9 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
       const walletId = `wallet-${cluster.hub}-${i}`;
       nodes.push({
         id: walletId,
-        label: `Wallet ${i + 1}`,
+        label: `W${i + 1}`,
         group: `chain-${cluster.chain}`,
-        size: 3,
+        size: 1.5,
         isController: false,
       });
       links.push({ source: hubId, target: walletId, value: cluster.clusterScore });
@@ -257,7 +258,7 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
 
     const tokenNode = tokens.find(t => t.symbol === cluster.sharedTokens);
     if (tokenNode) {
-      links.push({ source: hubId, target: `token-${tokenNode.symbol}`, value: cluster.clusterScore * 2 });
+      links.push({ source: hubId, target: `token-${tokenNode.symbol}`, value: cluster.clusterScore * 1.5 });
     }
   }
 
@@ -273,9 +274,9 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
       const relatedId = `related-${whale.address}-${i}`;
       nodes.push({
         id: relatedId,
-        label: `Related ${i + 1}`,
+        label: `R${i + 1}`,
         group: `chain-${whale.chain}`,
-        size: 2,
+        size: 1,
         isController: false,
       });
       links.push({ source: whaleId, target: relatedId, value: 2 });
