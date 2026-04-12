@@ -190,3 +190,30 @@ export async function fetchTradeQuote(chain: string, from: string, to: string, a
 export async function fetchAccount() {
   return execNansen('account', []);
 }
+
+export async function fetchWalletList() {
+  return execNansen('wallet list', []);
+}
+
+export async function fetchWalletCreate(name: string) {
+  return execNansen('wallet create', ['--name', name]);
+}
+
+export async function fetchWalletShow(name?: string) {
+  const args = name ? ['--name', name] : [];
+  return execNansen('wallet show', args);
+}
+
+export async function fetchTradeExecute(quoteId: string, wallet?: string) {
+  const args = ['--quote', quoteId];
+  if (wallet) args.push('--wallet', wallet);
+  return execNansen('trade execute', args);
+}
+
+export async function fetchProfilerCounterparties(address: string, chain: Chain, limit = 10) {
+  return execNansen('research profiler counterparties', ['--address', address, '--chain', chain, '--limit', String(limit)]);
+}
+
+export async function fetchSmartMoneyHistoricalHoldings(chain: Chain, limit = 5) {
+  return execNansen('research smart-money historical-holdings', ['--chain', chain, '--limit', String(limit)]);
+}

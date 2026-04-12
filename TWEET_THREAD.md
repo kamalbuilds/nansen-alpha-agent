@@ -1,122 +1,79 @@
-# Nansen Alpha Agent - Submission Tweet Thread
+# Nansen Alpha Executor - Week 4 Tweet Thread
 
-## Option A: Thread (RECOMMENDED)
+## Tweet 1 (Hook + Video)
 
-### Tweet 1 (Hook + Video)
+Built an autonomous smart money pipeline that chains 26 real @nansen_ai CLI calls in a single run.
 
-> Built nansen-alpha-agent: an AI intelligence system that detects when smart money wallets are coordinating across chains, cross-references against @Polymarket crowd sentiment, and generates trade theses explaining WHY.
->
-> Not a dashboard. An autonomous analyst.
->
-> [30s VIDEO of TUI + Web Dashboard]
->
-> @nansen_ai #NansenCLI
+Discovery -> Token Deep Dive -> Whale Profiling -> Conviction Scoring -> Trade Execution
 
-### Tweet 2 (The Innovation)
+All on Solana + Base. Full nansen-trading skill integration.
 
-> What makes this different from every other Nansen CLI project:
->
-> 1. Syndicate Detection: finds wallet groups buying the same token within 30min across 8 chains
-> 2. Polymarket Divergence: spots where smart money disagrees with the crowd
-> 3. AI Reasoning: LLM explains what the data means, not just displays it
-> 4. Accuracy Tracking: proves whether signals were right
+#NansenCLI
 
-### Tweet 3 (Tech Proof)
+[VIDEO/GIF of pipeline running in terminal]
 
-> Under the hood:
-> - 16 Nansen CLI endpoints in an interconnected pipeline
-> - 8 chains scanned simultaneously
-> - Cross-chain syndicate detection with coordination scoring
-> - Real-time Polymarket API integration
-> - Telegram alerts for high-conviction signals
-> - 210 tests across 13 test files, 0 TypeScript errors
->
-> Mock mode included: `npm run mock` works without API key
+## Tweet 2 (Discovery Phase)
 
-### Tweet 4 (Web Dashboard)
+How it works:
 
-> Live web dashboard for visual analysis:
-> - Multi-chain netflow heatmap
-> - Syndicate relationship graph
-> - SM vs Polymarket divergence board
-> - Historical signal accuracy tracker
->
-> [SCREENSHOT of web dashboard]
->
-> Try it: [Vercel URL]
+Phase 1: Scans smart money netflow + token screener across Solana & Base (7 CLI calls)
 
-### Tweet 5 (CTA)
+Filters stablecoins, scores by netflow + volume + momentum
 
-> GitHub: https://github.com/kamalbuilds/nansen-alpha-agent
->
-> Every other tool shows you data. This one tells you what it means, finds hidden coordination, and proves it was right.
->
-> @nansen_ai #NansenCLI
+Result: 25 tokens scanned, 4 alpha signals identified
 
----
+Top signal today: +26.76% price change, $27.9M volume, positive smart money netflow
 
-## Option B: Single Tweet (Punchy)
+## Tweet 3 (Deep Dive)
 
-> nansen-alpha-agent: when 12 smart money wallets buy ETH across 4 chains within 30 minutes, this AI detects the coordination, cross-checks @Polymarket odds, generates a trade thesis, and sends you a Telegram alert.
->
-> Syndicate detection + AI reasoning + accuracy tracking. Nobody else built this.
->
-> 16 endpoints, 8 chains, 210 tests, live web dashboard.
->
-> [VIDEO]
-> https://github.com/kamalbuilds/nansen-alpha-agent
-> @nansen_ai #NansenCLI
+Phase 2: Deep dives top 3 tokens (9 CLI calls)
 
----
+For each token:
+- `token holders` (whale distribution)
+- `token who-bought-sold` (smart money vs retail)
+- `token flow-intelligence` (CEX in/outflow patterns)
 
-## Option C: Visual-first Thread
+This separates noise from real accumulation.
 
-### Tweet 1
+## Tweet 4 (Whale Profiling)
 
-> [VIDEO: TUI showing syndicate detection in real-time]
->
-> "Syndicate detected: 8 wallets coordinating on ETH across ethereum, arbitrum, base, optimism. Coordination score: 92/100. Controller wallet: 0x7a2..."
->
-> nansen-alpha-agent finds what no human can see in the noise.
->
-> @nansen_ai #NansenCLI
+Phase 3 + 4: Whale Profiling + Conviction Scoring (8 CLI calls)
 
-### Tweet 2
+Extracts top holder addresses, then checks:
+- `profiler labels` (Fund? Smart Trader? 30D/90D Smart?)
+- `profiler pnl-summary` (actually profitable?)
+- `token indicators` (on-chain technicals)
 
-> [SCREENSHOT: Web dashboard with divergence board]
->
-> Smart money is 85% bullish on ETH. @Polymarket says 60% chance it drops.
->
-> Who's right? The AI analyzes on-chain evidence and generates a thesis. Then tracks accuracy over time.
->
-> This is what separates a tool from an intelligence system.
+Final score: 0-100 conviction with BUY / WATCH / SKIP recommendation.
 
-### Tweet 3
+## Tweet 5 (Execution)
 
-> GitHub: https://github.com/kamalbuilds/nansen-alpha-agent
->
-> Features no other entry has:
-> - Wallet syndicate detection (temporal clustering)
-> - Polymarket divergence analysis
-> - AI trade thesis generation
-> - Signal accuracy tracking with proof
-> - Telegram alert bot
-> - Live web dashboard + TUI
->
-> @nansen_ai #NansenCLI
+Phase 5: Trade Execution with nansen-trading skill (2-3 CLI calls)
 
----
+- `wallet list` / `wallet create`
+- `trade quote` (SOL -> top token on Solana)
+- `trade execute` (optional, with --execute flag)
 
-## Final Stats (Updated)
+Research -> Action in one pipeline. Your agent doesn't just read, it trades.
 
-- [x] Total test count: **210 tests, 13 test files**
-- [x] Nansen endpoint count: **16 endpoints**
-- [x] TUI: **6-pane layout** (netflow, syndicates, convergence, divergence, AI thesis, performance)
-- [x] Web dashboard: **3 pages** (dashboard, syndicates graph, accuracy tracker)
-- [x] Modules: syndicate detection, polymarket divergence, telegram bot, accuracy tracker, AI analyzer
-- [x] Chains: **8** (ethereum, solana, base, arbitrum, polygon, optimism, avalanche, bnb)
-- [x] Mock accuracy: **~65%** (realistic for SM signal following)
-- [ ] Screenshot of TUI with syndicates
-- [ ] Screenshot of web dashboard
-- [ ] 30s screen recording
-- [ ] Vercel deployment URL
+## Tweet 6 (Stats)
+
+Pipeline stats from today's live run:
+
+- 26 CLI calls in 34 seconds
+- 16 unique nansen endpoints
+- 2 chains (Solana + Base)
+- 4 tokens analyzed, 3 whales profiled
+- Full markdown report with telemetry
+
+Every data point from real nansen-cli calls. Zero mock data.
+
+## Tweet 7 (CTA)
+
+~400 lines of TypeScript. No complex AI wrappers. Just nansen-cli doing the heavy lifting.
+
+GitHub: https://github.com/kamalbuilds/nansen-alpha-agent
+
+The CLI is the hero. The code just orchestrates it.
+
+@nansen_ai #NansenCLI

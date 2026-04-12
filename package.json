@@ -10,6 +10,8 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsx src/index.tsx",
+    "pipeline": "tsx src/alpha-pipeline.ts",
+    "pipeline:execute": "tsx src/alpha-pipeline.ts --execute",
     "mock": "NANSEN_MOCK=true tsx src/index.tsx",
     "test": "vitest run",
     "test:watch": "vitest",
