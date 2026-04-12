@@ -13,6 +13,8 @@ Autonomous smart money intelligence pipeline with **live 3D dashboard**: **52 re
 
 ## Live Dashboard
 
+**[View Live Demo](https://nansen-alpha-agent.vercel.app)**
+
 Interactive web dashboard with real pipeline data visualization:
 
 - **3D Whale Network Graph**: Force-directed 3D visualization of whale wallet clusters, coordination hubs, and token relationships using WebGL
