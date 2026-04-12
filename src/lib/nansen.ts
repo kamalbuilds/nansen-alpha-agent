@@ -217,3 +217,89 @@ export async function fetchProfilerCounterparties(address: string, chain: Chain,
 export async function fetchSmartMoneyHistoricalHoldings(chain: Chain, limit = 5) {
   return execNansen('research smart-money historical-holdings', ['--chain', chain, '--limit', String(limit)]);
 }
+
+export async function fetchPerpScreener(days = 30) {
+  return execNansen('research perp screener', ['--days', String(days)]);
+}
+
+export async function fetchPerpLeaderboard(days = 30) {
+  return execNansen('research perp leaderboard', ['--days', String(days)]);
+}
+
+export async function fetchProfilerRelatedWallets(address: string, chain: Chain) {
+  return execNansen('research profiler related-wallets', ['--address', address, '--chain', chain]);
+}
+
+export async function fetchProfilerTrace(address: string, chain: Chain, depth = 2, width = 5) {
+  return execNansen('research profiler trace', ['--address', address, '--chain', chain, '--depth', String(depth), '--width', String(width), '--delay', '500']);
+}
+
+export async function fetchProfilerCompare(addresses: string, chain: Chain) {
+  return execNansen('research profiler compare', ['--addresses', addresses, '--chain', chain]);
+}
+
+export async function fetchProfilerTransactions(address: string, chain: Chain, days = 7) {
+  return execNansen('research profiler transactions', ['--address', address, '--chain', chain, '--days', String(days)]);
+}
+
+export async function fetchProfilerHistoricalBalances(address: string, chain: Chain, days = 30) {
+  return execNansen('research profiler historical-balances', ['--address', address, '--chain', chain, '--days', String(days)]);
+}
+
+export async function fetchProfilerSearch(query: string) {
+  return execNansen('research profiler search', ['--query', query]);
+}
+
+export async function fetchTokenPnl(chain: Chain, token: string, days = 30) {
+  return execNansen('research token pnl', ['--chain', chain, '--token', token, '--days', String(days)]);
+}
+
+export async function fetchTokenDexTrades(chain: Chain, token: string, days = 7) {
+  return execNansen('research token dex-trades', ['--chain', chain, '--token', token, '--days', String(days)]);
+}
+
+export async function fetchTokenOhlcv(chain: Chain, token: string) {
+  return execNansen('research token ohlcv', ['--chain', chain, '--token', token]);
+}
+
+export async function fetchTokenPerpPositions(symbol: string) {
+  return execNansen('research token perp-positions', ['--symbol', symbol]);
+}
+
+export async function fetchTokenJupDca(token: string) {
+  return execNansen('research token jup-dca', ['--token', token]);
+}
+
+export async function fetchPortfolioDefi(wallet: string) {
+  return execNansen('research portfolio defi', ['--wallet', wallet]);
+}
+
+export async function fetchNansenAgent(question: string, expert = false) {
+  const args = [question];
+  if (expert) args.push('--expert');
+  return execNansen('agent', args);
+}
+
+export async function fetchAlertsList() {
+  return execNansen('alerts list', []);
+}
+
+export async function fetchAlertsCreate(name: string, type: string, chains: string, options: string[] = []) {
+  return execNansen('alerts create', ['--name', name, '--type', type, '--chains', chains, ...options]);
+}
+
+export async function fetchSearch(query: string) {
+  return execNansen('research search', ['--query', query]);
+}
+
+export async function fetchPredictionMarketScreener() {
+  return execNansen('research prediction-market market-screener', []);
+}
+
+export async function fetchSmartMoneyPerpTrades(chain: Chain, limit = 10) {
+  return execNansen('research smart-money perp-trades', ['--chain', chain, '--limit', String(limit)]);
+}
+
+export async function fetchSmartMoneyDCAs(chain: Chain, limit = 10) {
+  return execNansen('research smart-money dcas', ['--chain', chain, '--limit', String(limit)]);
+}

@@ -1,79 +1,65 @@
-# Nansen Alpha Executor - Week 4 Tweet Thread
+# Nansen Alpha Executor v2 - Week 4 Tweet Thread
 
-## Tweet 1 (Hook + Video)
+## Tweet 1 (Hook)
 
-Built an autonomous smart money pipeline that chains 26 real @nansen_ai CLI calls in a single run.
+Built Nansen Alpha Executor v2 for the #NansenCLI contest.
 
-Discovery -> Token Deep Dive -> Whale Profiling -> Conviction Scoring -> Trade Execution
+52 real CLI calls across 28 unique endpoints in a single pipeline run.
 
-All on Solana + Base. Full nansen-trading skill integration.
+Not just discovery. Full coordination detection + 8-factor risk gate + perp intelligence + AI agent + execution.
 
-#NansenCLI
+@nansen_ai
 
-[VIDEO/GIF of pipeline running in terminal]
+[VIDEO of pipeline running]
 
-## Tweet 2 (Discovery Phase)
+## Tweet 2 (The Edge)
 
-How it works:
+What makes this different from other entries:
 
-Phase 1: Scans smart money netflow + token screener across Solana & Base (7 CLI calls)
+Coordination detection. Instead of profiling whales individually, it builds a wallet graph using related-wallets + counterparties + compare.
 
-Filters stablecoins, scores by netflow + volume + momentum
+Found 3 coordination clusters in the live run. Wallets that trade together = stronger signal.
 
-Result: 25 tokens scanned, 4 alpha signals identified
+## Tweet 3 (Risk Gate)
 
-Top signal today: +26.76% price change, $27.9M volume, positive smart money netflow
+Every trade must pass an 8-factor risk scoring gate before execution:
 
-## Tweet 3 (Deep Dive)
+Market Cap (15%)
+Liquidity Depth (15%)
+Smart Money Flow (20%)
+Whale Backing (15%)
+Buy/Sell Ratio (10%)
+Coordination Signal (10%)
+Price Momentum (10%)
+Holder Distribution (5%)
 
-Phase 2: Deep dives top 3 tokens (9 CLI calls)
+Grade A/B/C = gate OPEN
+Grade D/F = trade BLOCKED
 
-For each token:
-- `token holders` (whale distribution)
-- `token who-bought-sold` (smart money vs retail)
-- `token flow-intelligence` (CEX in/outflow patterns)
+## Tweet 4 (8 Phases)
 
-This separates noise from real accumulation.
+8-phase pipeline:
+1. Multi-chain discovery (netflow, screener, dex, holdings, dcas, historical)
+2. Token deep dive (holders, buy/sell, flow-intel, dex-trades, pnl, jup-dca)
+3. Whale profiling + coordination (labels, pnl, counterparties, related-wallets, compare)
+4. Perp intelligence (screener, leaderboard, positions)
+5. Conviction + risk gate
+6. Nansen AI agent analysis
+7. Risk-gated execution
+8. Report + SKILL.md
 
-## Tweet 4 (Whale Profiling)
+## Tweet 5 (Live Results + CTA)
 
-Phase 3 + 4: Whale Profiling + Conviction Scoring (8 CLI calls)
+Live run (April 12, 2026):
 
-Extracts top holder addresses, then checks:
-- `profiler labels` (Fund? Smart Trader? 30D/90D Smart?)
-- `profiler pnl-summary` (actually profitable?)
-- `token indicators` (on-chain technicals)
-
-Final score: 0-100 conviction with BUY / WATCH / SKIP recommendation.
-
-## Tweet 5 (Execution)
-
-Phase 5: Trade Execution with nansen-trading skill (2-3 CLI calls)
-
-- `wallet list` / `wallet create`
-- `trade quote` (SOL -> top token on Solana)
-- `trade execute` (optional, with --execute flag)
-
-Research -> Action in one pipeline. Your agent doesn't just read, it trades.
-
-## Tweet 6 (Stats)
-
-Pipeline stats from today's live run:
-
-- 26 CLI calls in 34 seconds
-- 16 unique nansen endpoints
-- 2 chains (Solana + Base)
-- 4 tokens analyzed, 3 whales profiled
-- Full markdown report with telemetry
+52 CLI calls in 115.6s
+15 unique endpoints hit
+5 tokens analyzed, 4 whales profiled
+3 coordination clusters detected
+JLP: Grade A (8.5/10), WSTETH: Grade A (8.8/10)
 
 Every data point from real nansen-cli calls. Zero mock data.
 
-## Tweet 7 (CTA)
-
-~400 lines of TypeScript. No complex AI wrappers. Just nansen-cli doing the heavy lifting.
-
 GitHub: https://github.com/kamalbuilds/nansen-alpha-agent
-
-The CLI is the hero. The code just orchestrates it.
 
 @nansen_ai #NansenCLI

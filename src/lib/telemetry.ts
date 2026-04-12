@@ -52,6 +52,21 @@ export function classifyRole(command: string): string {
   if (command.includes('trade execute')) return 'Trade Exec';
   if (command.includes('account')) return 'Account';
   if (command.includes('alerts')) return 'Alerts';
+  if (command.includes('related-wallets')) return 'Related Wallets';
+  if (command.includes('trace')) return 'Wallet Trace';
+  if (command.includes('compare')) return 'Wallet Compare';
+  if (command.includes('transactions')) return 'Transactions';
+  if (command.includes('historical-balances')) return 'Historical Balances';
+  if (command.includes('search')) return 'Search';
+  if (command.includes('perp screener')) return 'Perp Screener';
+  if (command.includes('perp leaderboard')) return 'Perp Leaderboard';
+  if (command.includes('perp-positions')) return 'Perp Positions';
+  if (command.includes('perp-trades')) return 'Perp Trades';
+  if (command.includes('jup-dca')) return 'Jupiter DCA';
+  if (command.includes('portfolio')) return 'DeFi Portfolio';
+  if (command.includes('agent')) return 'AI Agent';
+  if (command.includes('prediction-market')) return 'Prediction Market';
+  if (command.includes('wallet')) return 'Wallet';
   return 'Other';
 }
 
