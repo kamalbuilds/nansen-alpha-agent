@@ -218,7 +218,7 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
       id: `token-${token.symbol}`,
       label: token.symbol,
       group: `chain-${token.chain}`,
-      size: 4,
+      size: 3,
       isController: false,
     });
   }
@@ -229,7 +229,7 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
       id: `whale-${whale.address}`,
       label: shortAddr,
       group: `chain-${whale.chain}`,
-      size: 2.5 + Math.min(whale.counterparties, 3) * 0.5,
+      size: 1.8 + Math.min(whale.counterparties, 3) * 0.3,
       isController: whale.counterparties > 2,
     });
   }
@@ -240,7 +240,7 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
       id: hubId,
       label: `Hub ${cluster.hub.slice(0, 6)}`,
       group: `chain-${cluster.chain}`,
-      size: 3 + Math.min(cluster.clusterScore, 5) * 0.3,
+      size: 2 + Math.min(cluster.clusterScore, 5) * 0.2,
       isController: true,
     });
 
@@ -250,7 +250,7 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
         id: walletId,
         label: `W${i + 1}`,
         group: `chain-${cluster.chain}`,
-        size: 1.5,
+        size: 1,
         isController: false,
       });
       links.push({ source: hubId, target: walletId, value: cluster.clusterScore });
@@ -258,7 +258,7 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
 
     const tokenNode = tokens.find(t => t.symbol === cluster.sharedTokens);
     if (tokenNode) {
-      links.push({ source: hubId, target: `token-${tokenNode.symbol}`, value: cluster.clusterScore * 1.5 });
+      links.push({ source: hubId, target: `token-${tokenNode.symbol}`, value: cluster.clusterScore });
     }
   }
 
@@ -267,7 +267,7 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
     const relatedToken = whale.chain === 'solana' ? 'JLP' : 'PLAY';
     const tokenId = `token-${relatedToken}`;
     if (nodes.find(n => n.id === tokenId)) {
-      links.push({ source: whaleId, target: tokenId, value: 3 });
+      links.push({ source: whaleId, target: tokenId, value: 2 });
     }
 
     for (let i = 0; i < Math.min(whale.relatedWallets, 2); i++) {
@@ -276,10 +276,10 @@ export function getWhaleNetworkGraph(): { nodes: GraphNode[]; links: GraphLink[]
         id: relatedId,
         label: `R${i + 1}`,
         group: `chain-${whale.chain}`,
-        size: 1,
+        size: 0.7,
         isController: false,
       });
-      links.push({ source: whaleId, target: relatedId, value: 2 });
+      links.push({ source: whaleId, target: relatedId, value: 1 });
     }
   }
 
